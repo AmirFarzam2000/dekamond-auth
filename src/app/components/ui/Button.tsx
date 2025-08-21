@@ -11,9 +11,7 @@ export default function Button({ loading, children, disabled, ...props }: Button
     const isDisabled = disabled || loading;
     return (
         <button className={styles.button} disabled={isDisabled} {...props}>
-            {loading ? <div className={styles.dashboard}>
-                <Spinner label="Loading" />
-            </div> : children}
+            {loading ? <Spinner label="Loading" /> : children}
         </button>
     );
 }
