@@ -1,0 +1,28 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+}
+
+.spinner {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 3px solid rgba(255,255,255,0.18);
+  border-top-color: var(--primary);
+  animation: spin 800ms linear infinite;
+}
+
+.text {
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  font-size: clamp(0.9rem, 1.2vw + 0.6rem, 1rem);
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+
